@@ -3,8 +3,9 @@ Welcome to the CompNet wiki!
 # Assignment #1 Socket Programming - Client
 
 ## bzero((char *) &sin, sizeof(sin));
-* set all values in buffer to 0
-* first argument : pointer to buffer / second : buffer size
+* 버퍼에 있는 값을 전부 0으로 설정
+* 첫번째 인자 : 버퍼를 가리키는 포인터 / 두번째 인자 : 버퍼 크기 
 
 ## sin.sin_port=htons(SERVER_PORT);
-* converts a port number in host byte order to a port number in network byte order using htons()
+* 포트 값을 호스트 바이스 정렬에서 네트워크 바이트 정렬로 바꿔준다.
+
