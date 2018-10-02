@@ -1,5 +1,7 @@
 Welcome to the CompNet wiki!
 
+# Assignment #1 Socket Programming - Client
+
 ## bzero((char *) &sin, sizeof(sin));
 * set all values in buffer to 0
 * first argument : pointer to buffer / second : buffer size
